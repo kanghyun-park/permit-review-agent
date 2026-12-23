@@ -7,6 +7,15 @@
 - 개발 기간: 2026-09-29 ~ 10-06
 - **수상: 대학부 입선** ((사)경남인공지능아이시티협회장상)
 - **한계와 법적 근거가 없는 값은 [LIMITATIONS.md](LIMITATIONS.md)에 ID별로 정리했습니다.**
+- **맡은 일(박강현):** 데이터 분석, 모델 설계 등 개발 전반에 참여
+- **원본 저장소:** [juhwanseok/permit-review-agent](https://github.com/juhwanseok/permit-review-agent) (3인 팀 프로젝트)
+- **AI 활용:** 코딩 보조로 Claude와 ChatGPT(Codex)를 사용했습니다(개발완료보고서 3.6).
+
+![실행 화면](docs/screens.png)
+
+## 시스템 구조
+
+![시스템 구조](docs/architecture.png)
 
 ## 대회 개요
 
